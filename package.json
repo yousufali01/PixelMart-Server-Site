@@ -22,7 +22,6 @@
     "db:assign-creators": "node src/db/creatorAssignments.js"
   },
   "dependencies": {
-    "@vercel/config": "^0.16.0",
     "aws4fetch": "^1.0.20",
     "better-auth": "^1.7.30",
     "cors": "^2.8.6",
