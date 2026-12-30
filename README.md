@@ -16,8 +16,8 @@ PixelMart is a multi-vendor marketplace where creators sell digital products (te
 
 | | |
 |---|---|
-| Live frontend | https://pixelmartclient.vercel.app |
-| Live API | https://pixelmartserver-three.vercel.app |
+| Live frontend | https://pixelmartclientsite.vercel.app |
+| Live API | https://pixelmartserversite.vercel.app |
 | Server repository | https://github.com/yousufali01/pixelmart-server |
 | Client repository | https://github.com/yousufali01/pixelmart-client |
 

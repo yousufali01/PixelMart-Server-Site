@@ -107,8 +107,8 @@ export async function initAuth({ uri = env.MONGO_URI, dbName } = {}) {
   const trustedOrigins = [
     ...new Set([
       ...env.CORS_ORIGINS.filter((origin) => origin !== '*').map(normalizeOrigin),
-      'https://pixelmartclient.vercel.app',
-      'https://pixelmartserver-three.vercel.app',
+      'https://pixelmartclientsite.vercel.app',
+      'https://pixelmartserversite.vercel.app',
       'http://localhost:3000',
     ]),
   ];

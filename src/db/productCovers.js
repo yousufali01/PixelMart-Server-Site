@@ -15,7 +15,7 @@ import covers from './productCovers.json' with { type: 'json' };
  * an image a seller has since replaced is kept. `--apply` also refuses to save a
  * URL that does not answer with an image.
  */
-const BASE = (process.env.PRODUCT_COVER_BASE_URL || 'https://pixelmartclient.vercel.app').replace(/\/+$/, '');
+const BASE = (process.env.PRODUCT_COVER_BASE_URL || 'https://pixelmartclientsite.vercel.app').replace(/\/+$/, '');
 
 async function isImage(url) {
   try {

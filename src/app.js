@@ -14,8 +14,8 @@ import healthRouter from './routes/health.js';
 import v1Router from './routes/v1/index.js';
 
 const DEFAULT_ALLOWED_ORIGINS = new Set([
-  'https://pixelmartclient.vercel.app',
-  'https://pixelmartserver-three.vercel.app',
+  'https://pixelmartclientsite.vercel.app',
+  'https://pixelmartserversite.vercel.app',
   'http://localhost:3000',
 ]);
 
